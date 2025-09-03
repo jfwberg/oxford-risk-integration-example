@@ -1,0 +1,38 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "v64.0 - 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": true,
+      "package": "Oxford Risk - Integration Example",
+      "versionDescription": "An example Lightning Web Component to demonstrate real-time integration between Oxford Risk and Salesforce",
+      "dependencies": [
+        {
+          "package": "Lightweight - Apex Unit Test Util v2@2.5.0-1"
+        },
+        {
+          "package": "Lightweight - Apex LWC Util@0.9.0-1"
+        },
+        {
+          "package": "Lightweight - REST Util@0.13.0-1"
+        },
+        {
+          "package": "Lightweight - JSON Util@0.8.0-1"
+        }
+      ]
+    }
+  ],
+  "name": "oxford-risk-integration-example",
+  "namespace": "dapp",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "64.0",
+  "packageAliases": {
+    "Oxford Risk - Integration Example": "0HoKk000000TN1FKAW",
+    "Lightweight - Apex Unit Test Util v2@2.5.0-1": "04tP3000000rUmLIAU",
+    "Lightweight - Apex LWC Util@0.9.0-1": "04tP30000012SvhIAE",
+    "Lightweight - REST Util@0.13.0-1": "04tP3000000wMhhIAE",
+    "Lightweight - JSON Util@0.8.0-1": "04tP3000000tDMPIA2",
+    "Oxford Risk - Integration Example@0.1.0-1": "04tKk000000kaZUIAY"
+  }
+}

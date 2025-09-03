@@ -1,0 +1,17 @@
+/* light touch: keep SLDS look, just tint background & border */
+.warn {
+  border-radius: var(--lwc-borderRadiusMedium);
+  padding: var(--lwc-spacingSmall);
+}
+
+/* soft yellow */
+.warn-yellow {
+  background-color: #fff7e6;      /* gentle warning */
+  border-color: #f3c776;          /* subtle border */
+}
+
+/* soft red */
+.warn-red {
+  background-color: #fde7e9;      /* error-ish */
+  border-color: #ea6a6a;
+}

@@ -1,0 +1,57 @@
+<template>
+    <lightning-card icon-name={iconName} variant="base">
+
+        <lightning-spinner
+            lwc:if          = {loading}
+            alternative-text= "Loading"
+            size            = "medium"
+            variant         = "base"
+        ></lightning-spinner>
+
+        <div slot="title">
+            {title}
+        </div>
+
+        <div class="slds-box warn warn-yellow" lwc:if={hasError}>
+            {errorMessage}
+        </div>
+
+        <lightning-tabset>
+            <lightning-tab label="Client Details">
+                <div class="slds-var-p-around_small ta">
+                    <lightning-datatable
+                        lwc:if                  = {ldtVisible}
+                        key-field               = {ldt.keyField}
+                        data                    = {ldt.data}
+                        columns                 = {ldt.columns}
+                        hide-checkbox-column    = {ldt.hideCheckboxColumn}
+                        show-row-number-column  = {ldt.showRowNumberColumn}
+                    ></lightning-datatable>
+                </div>
+            </lightning-tab>
+            <lightning-tab label="Analyses">
+                <div class="slds-var-p-around_small ta">
+                    <lightning-combobox
+                        lwc:if      = {analysesTypeVisible}    
+                        name        = "analysesType"
+                        label       = "Available Analyses Type"
+                        value       = {analysesTypeSelected}
+                        placeholder = "Select Analyses Type"
+                        options     = {analysesTypeOptions}
+                        onchange    = {handleAnalysesTypeChange}
+                        class       = "slds-p-bottom_medium"
+                    ></lightning-combobox>
+                    
+                    <lightning-datatable
+                        lwc:if                  = {analysesLdtVisible}
+                        key-field               = {analysesLdt.keyField}
+                        data                    = {analysesLdt.data}
+                        columns                 = {analysesLdt.columns}
+                        hide-checkbox-column    = {analysesLdt.hideCheckboxColumn}
+                        show-row-number-column  = {analysesLdt.showRowNumberColumn}
+                    ></lightning-datatable>
+                </div>
+            </lightning-tab>
+        </lightning-tabset>
+    </lightning-card>
+</template>
